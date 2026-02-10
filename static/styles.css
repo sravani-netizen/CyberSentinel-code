@@ -1,0 +1,190 @@
+/* static/styles.css */
+/* Keep your existing styles (you had them) - below are only additions/adjustments for confidence bars */
+/* If you already had your full styles, replace with this full file which includes your previous UI styles
+   (I included your original look + confidence styles). */
+
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BEAUTIFUL BACKGROUND */
+body {
+  background: linear-gradient(120deg, #1f1c2c, #928dab);
+  height: 100vh;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* MAIN CENTER WRAPPER */
+.center-wrapper {
+  width: 85%;
+  max-width: 1200px;
+  text-align: center;
+}
+
+/* TITLE */
+.title {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+/* FLEX CONTAINER */
+.cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+/* EACH BOX */
+.card-box {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 25px;
+  width: 45%;
+  min-width: 350px;
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* SECTION TITLES */
+.section-title {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* INPUTS */
+.form__input {
+  width: 100%;
+  background: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 16px;
+  font-size: 1rem;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.form__label {
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+/* BUTTONS */
+.button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  font-size: 1.05rem;
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #333;
+  transition: 0.2s;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+}
+
+/* RESULT BOXES */
+.result-box {
+  margin-top: 15px;
+  padding: 12px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 10px;
+  min-height: 50px;
+}
+
+/* Result row */
+.result-row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: stretch;
+  justify-content: center;
+}
+
+/* result label */
+.result-label {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Confidence bar wrapper */
+.confidence-wrapper {
+  margin-top: 6px;
+  text-align: left;
+}
+
+/* label for confidence */
+.confidence-label {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+  opacity: 0.95;
+}
+
+/* track */
+.confidence-track {
+  width: 100%;
+  height: 14px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.2);
+}
+
+/* bar (orange gradient) */
+.confidence-bar {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg,#ff9a3c,#ff7a00);
+  border-radius: 10px;
+  transition: width 900ms cubic-bezier(.2,.8,.2,1);
+  box-shadow: 0 4px 12px rgba(255,122,0,0.18);
+}
+
+/* loading / error small helpers */
+.result-loading {
+  opacity: 0.95;
+  font-style: italic;
+}
+
+.result-error {
+  color: #ffcccc;
+  background: rgba(255,0,0,0.08);
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .cards-container {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .card-box {
+    width: 100%;
+  }
+}

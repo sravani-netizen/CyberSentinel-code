@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CyberSentinel — Security Scanner</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/static/styles.css" />
+</head>
+
+<body>
+    <div class="center-wrapper">
+
+        <h1 class="title">CyberSentinel Security Scanner</h1>
+
+        <div class="cards-container">
+
+            <!-- URL Scanner -->
+            <div class="card-box">
+                <h2 class="section-title">Phishing URL Detection</h2>
+
+                <form id="phishForm" onsubmit="return false;">
+                    <input type="text" class="form__input" id="urlInput" placeholder="Enter URL" required />
+                    <label class="form__label">URL</label>
+                    <button class="button" id="checkUrlBtn">Check URL</button>
+                </form>
+
+                <div id="urlResult" class="result-box"></div>
+            </div>
+
+            <!-- Cyberbullying Scanner -->
+            <div class="card-box">
+                <h2 class="section-title">Cyberbullying Message Detection</h2>
+
+                <form id="bullyForm" onsubmit="return false;">
+                    <textarea class="form__input" id="textInput" placeholder="Enter message here..." rows="6"></textarea>
+                    <label class="form__label">Message</label>
+                    <button class="button" id="checkTextBtn">Analyze</button>
+                </form>
+
+                <div id="textResult" class="result-box"></div>
+            </div>
+
+        </div>
+
+        
+    </div>
+<script src="/static/script.js"></script>
+
+    
+</body>
+</html>
